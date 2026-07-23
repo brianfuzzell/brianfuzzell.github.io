@@ -1,3 +1,192 @@
-theme: jekyll-theme-cayman
-title: Brian Fuzzell
-description: [brahy-uhn fuhz-ell]
+# Site
+repository: brianfuzzell/brianfuzzell.github.io
+favicon: images/favicon.ico
+
+# Content configuration version
+version: 2
+
+# Personal info
+name: Brian Fuzzell
+title: Software Engineer · Franklin, TN
+email: bfuzzell@gmail.com
+
+# Dark Mode (true/false/never)
+darkmode: true
+
+# Social links
+github_username: brianfuzzell
+linkedin_username: brianfuzzell
+
+# About Section
+about_content: |
+  I'm a Software Engineer with a strong background in QA, especially at B2B and B2C SaaS companies. I enjoy building and problem solving so customers have excellent experiences in high quality products.
+
+  If you'd like to dive deeper, I can share stories about that one time I jammed with Conan O'Brien, or what it was like to be the subject of a children's book.
+
+content:
+  - title: Projects
+    layout: list
+    content:
+      - layout: left
+        border: weak
+        title: Signal Chain
+        additional_links:
+          - title: View on GitHub
+            icon: fab fa-github
+            url: https://github.com/brianfuzzell/SignalChain
+        description: |
+          Final C# .NET / React.js capstone project. Gives studio owners an easy way to showcase and maintain a list of recording studio gear and instrument inventory, songs produced, and the connections between gear used on specific songs (and vice versa). Users can add, edit, or remove inventory, songs, and the joining connections between them. Styled with React Bootstrap and custom CSS.
+      - layout: left
+        title: Carefree Carpool
+        additional_links:
+          - title: View on GitHub
+            icon: fab fa-github
+            url: https://github.com/brianfuzzell/client-capstone-carefree-carpool
+        description: |
+          React capstone project providing a scheduling and communication solution for carpool drivers and riders. Users can check the latest schedule on the go with a mobile-first UI, add a second driver and unlimited riders to their accounts, and schedule, edit, or delete shifts in real time. Built with React.js, React Bootstrap, JSX, and custom CSS.
+  - title: Experience
+    layout: list
+    content:
+      - layout: right
+        border: weak
+        title: Nashville Software School
+        sub_title: Software Developer Apprentice
+        caption: February - July 2026 · Remote
+        description: |
+          Intensive full-time software development bootcamp focused on full stack fundamentals and problem solving. The second half of the program ran in a simulated company environment using Scrum methodology.
+          - Hands-on application of OOP fundamentals through group and individual projects reflecting real world business problems
+          - Source code version control and project management with Git/GitHub
+          - JavaScript fundamentals leveraging DRY, modular, readable code and reusable components
+          - Built browser-based single page applications using React, HTML, and CSS
+          - Styled applications with CSS frameworks Bootstrap and Materialize, and wrote custom styles as needed
+          - Application design through whiteboarding dependencies and building ERDs
+          - Created and modified database design/content using SQL, ADO.NET, and ORM tooling, including exposure to migrations
+          - Created RESTful APIs with C#/.NET using WebAPI
+      - layout: right
+        border: weak
+        title: Ludi
+        sub_title: Senior QA Engineer
+        caption: 2025 · Remote
+        description: |
+          - Tested flat file data integrations: data quality, ELT, Snowflake scripting
+          - Contract tested RESTful API endpoints in Postman
+          - E2E test automation: created and executed TypeScript tests to automate regression testing of Ludi's web application using Playwright with Cursor AI
+      - layout: right
+        border: weak
+        title: Tail Light
+        sub_title: Senior QA Engineer
+        caption: 2024 - 2025 · Remote
+        description: |
+          - Performed functional, integration, regression, and user acceptance testing on vehicle GPS tracking applications to ensure dependably high quality releases
+          - Led QA team in a high-growth company, ensuring quality amid 30% YoY growth
+          - Defined and executed test automation strategies using Playwright and TypeScript
+          - Contract tested RESTful API endpoints in Postman
+          - Partnered with engineers to resolve customer-facing issues
+          - Bug and defect tracking (Jira) from reporting to resolution across web and mobile platforms
+      - layout: right
+        border: weak
+        title: Soundstripe
+        sub_title: Senior QA Engineer / QA Engineer
+        caption: 2021 - 2024 · Remote
+        description: |
+          - Led testing efforts on music licensing products for high-profile features, directly influencing business KPIs (500% improvement in purchases, 26% organic traffic growth)
+          - Tested RESTful API endpoints in Postman to ensure partner integrations worked seamlessly
+          - Developed and executed test plans for web, mobile, and API testing (Postman), ensuring seamless integrations
+          - Created and executed test scripts in Cypress for automated regression testing of web applications
+          - Tested keyboard-only navigation, form validation, and responsive designs for accessibility standards
+      - layout: right
+        border: weak
+        title: Ramsey Solutions
+        sub_title: Test Engineer III
+        caption: 2018 - 2021
+        description: |
+          - Designed and implemented test strategies to support rapid product scaling from $1M to $15M revenue within the first year
+          - Ensured production applications worked reliably through continuous smoke, exploratory, regression, and user acceptance testing
+          - Provided technical leadership in test execution, defect tracking, and user acceptance testing
+          - Managed CI/CD pipelines to ensure efficient and error-free software deployments
+          - Monitored and maintained automated regression test suites
+      - layout: right
+        title: Emma, Inc.
+        sub_title: QA Analyst / Email Developer
+        caption: 2010 - 2017
+        description: |
+          - Conducted functional, user acceptance, and regression testing to ensure production apps worked as expected
+          - Partnered with engineers to investigate and resolve production issues raised through customer support escalations
+          - Owned defect tracking for new feature development from reporting to resolution
+          - Tested native iOS and Android mobile apps throughout development and release
+          - Created user stories, test cases, and test plans in an Agile environment
+          - Coordinated release schedules across multiple engineering teams
+          - Programmed customer designs and templates for email marketing in SaaS web applications
+          - Diagnosed and resolved code issues in email templates and campaigns through thorough testing and troubleshooting
+  - title: Education & Certifications
+    layout: list
+    content:
+      - layout: top-right
+        border: weak
+        title: Nashville Software School
+        sub_title: Full-Time, Full-Stack Software Development Bootcamp
+        caption: React.js, JavaScript, C# .NET
+      - layout: top-right
+        border: weak
+        title: University of Evansville
+        sub_title: Bachelor of Science in Mass Communications
+        caption: Concentration in Advertising and Business
+      - layout: top-right
+        border: weak
+        title: General Assembly
+        sub_title: Python Programming Short Course
+        caption: 3-month course on OOP & Exploratory Data Analysis
+      - layout: top-right
+        border: weak
+        title: Nashville State Community College
+        sub_title: Visual Communications and Graphic Design
+      - layout: top-right
+        border: weak
+        title: Certified ScrumMaster (CSM)
+        sub_title: Scrum Alliance
+        caption: Credential ID 2042197
+      - layout: top-right
+        border: weak
+        title: Certified Tester, Foundation Level (CTFL)
+        sub_title: ASTQB / ISTQB
+        caption: Credential ID 21-CTFL-00344-USA
+      - layout: top-right
+        title: "Cypress: Web Automation Testing from Zero to Hero"
+        sub_title: Udemy
+  - title: Skills
+    layout: text
+    content: |
+      **Client-side:** React, JavaScript, JSX, HTML, React Bootstrap, CSS
+
+      **Server-side:** C# .NET, WebAPI, RESTful APIs, Python
+
+      **Agentic Development:** Claude Code, Cursor
+
+      **Test Automation:** Playwright, Cypress, Postman (API Testing)
+
+      **CI/CD & DevOps:** Bamboo, GitHub, Bitbucket, GitLab
+
+      **Agile & Collaboration:** Scrum, Kanban, Technical Documentation
+
+# Footer
+footer_show_references: false
+
+# Build settings
+remote_theme: sproogen/modern-resume-theme
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+
+exclude: [
+  "Gemfile",
+  "Gemfile.lock",
+  "node_modules",
+  "vendor/bundle/",
+  "vendor/cache/",
+  "vendor/gems/",
+  "vendor/ruby/",
+  ]
