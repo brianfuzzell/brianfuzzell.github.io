@@ -4,17 +4,17 @@
 
 @import 'modern-resume-theme';
 
-@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 body {
-    font-family: "Questrial", sans-serif;
+    font-family: "Inter", sans-serif;
 }
 
-h1 {
+h1, h4 {
     font-family: "Bree Serif", serif;
 }
 
-h2, h3, h4, h5, h6 {
+h2, h3, h5, h6 {
     font-family: "Bree Serif", serif;
     color: #7ba591;
 }
