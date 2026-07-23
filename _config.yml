@@ -8,7 +8,7 @@ version: 2
 # Personal info
 name: Brian Fuzzell
 title: Software Engineer · Franklin, TN
-email: bfuzzell@gmail.com
+email: bfuzzell {at} gmail.com
 
 # Dark Mode (true/false/never)
 darkmode: true
@@ -28,7 +28,7 @@ content:
     layout: list
     content:
       - layout: left
-        border: weak
+        border: none
         title: Signal Chain
         additional_links:
           - title: View on GitHub
@@ -47,8 +47,8 @@ content:
   - title: Experience
     layout: list
     content:
-      - layout: right
-        border: weak
+      - layout: top
+        border: none
         title: Nashville Software School
         sub_title: Software Developer Apprentice
         caption: February - July 2026 · Remote
@@ -62,8 +62,8 @@ content:
           - Application design through whiteboarding dependencies and building ERDs
           - Created and modified database design/content using SQL, ADO.NET, and ORM tooling, including exposure to migrations
           - Created RESTful APIs with C#/.NET using WebAPI
-      - layout: right
-        border: weak
+      - layout: top
+        border: none
         title: Ludi
         sub_title: Senior QA Engineer
         caption: 2025 · Remote
@@ -71,8 +71,8 @@ content:
           - Tested flat file data integrations: data quality, ELT, Snowflake scripting
           - Contract tested RESTful API endpoints in Postman
           - E2E test automation: created and executed TypeScript tests to automate regression testing of Ludi's web application using Playwright with Cursor AI
-      - layout: right
-        border: weak
+      - layout: top
+        border: none
         title: Tail Light
         sub_title: Senior QA Engineer
         caption: 2024 - 2025 · Remote
@@ -83,8 +83,8 @@ content:
           - Contract tested RESTful API endpoints in Postman
           - Partnered with engineers to resolve customer-facing issues
           - Bug and defect tracking (Jira) from reporting to resolution across web and mobile platforms
-      - layout: right
-        border: weak
+      - layout: top
+        border: none
         title: Soundstripe
         sub_title: Senior QA Engineer / QA Engineer
         caption: 2021 - 2024 · Remote
@@ -94,8 +94,8 @@ content:
           - Developed and executed test plans for web, mobile, and API testing (Postman), ensuring seamless integrations
           - Created and executed test scripts in Cypress for automated regression testing of web applications
           - Tested keyboard-only navigation, form validation, and responsive designs for accessibility standards
-      - layout: right
-        border: weak
+      - layout: top
+        border: none
         title: Ramsey Solutions
         sub_title: Test Engineer III
         caption: 2018 - 2021
@@ -105,7 +105,7 @@ content:
           - Provided technical leadership in test execution, defect tracking, and user acceptance testing
           - Managed CI/CD pipelines to ensure efficient and error-free software deployments
           - Monitored and maintained automated regression test suites
-      - layout: right
+      - layout: top
         title: Emma, Inc.
         sub_title: QA Analyst / Email Developer
         caption: 2010 - 2017
@@ -121,36 +121,36 @@ content:
   - title: Education & Certifications
     layout: list
     content:
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: Nashville Software School
         sub_title: Full-Time, Full-Stack Software Development Bootcamp
         caption: React.js, JavaScript, C# .NET
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: University of Evansville
         sub_title: Bachelor of Science in Mass Communications
         caption: Concentration in Advertising and Business
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: General Assembly
         sub_title: Python Programming Short Course
         caption: 3-month course on OOP & Exploratory Data Analysis
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: Nashville State Community College
         sub_title: Visual Communications and Graphic Design
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: Certified ScrumMaster (CSM)
         sub_title: Scrum Alliance
         caption: Credential ID 2042197
-      - layout: top-right
-        border: weak
+      - layout: top
+        border: none
         title: Certified Tester, Foundation Level (CTFL)
         sub_title: ASTQB / ISTQB
         caption: Credential ID 21-CTFL-00344-USA
-      - layout: top-right
+      - layout: top
         title: "Cypress: Web Automation Testing from Zero to Hero"
         sub_title: Udemy
   - title: Skills
